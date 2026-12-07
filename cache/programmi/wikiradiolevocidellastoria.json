@@ -665,9 +665,9 @@
     "resolvedAt": 1796529739782
   },
   "ContentItem-96379047-ce64-41ef-a492-7827fb4f88f9": {
-    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30436959_1800.mp3",
+    "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30436959_1800.mp3",
     "date": "2026-09-27T11:33:00.000Z",
-    "resolvedAt": 1795405642591
+    "resolvedAt": 1796658239429
   },
   "ContentItem-7f866ee1-04f8-4b80-ba60-8b1da747c286": {
     "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30441942_1800.mp3",
@@ -875,9 +875,9 @@
     "resolvedAt": 1796594258704
   },
   "ContentItem-111aa02c-9339-4c8d-b627-49e08cf26992": {
-    "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30794001_1800.mp3",
+    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30794001_1800.mp3",
     "date": "2026-11-09T06:37:00.000Z",
-    "resolvedAt": 1795445690435
+    "resolvedAt": 1796658237801
   },
   "ContentItem-93ca13eb-da09-4667-a51c-c16fa3a20b5f": {
     "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30802716_1800.mp3",
@@ -940,9 +940,9 @@
     "resolvedAt": 1796594258064
   },
   "ContentItem-bab2f285-db4f-4624-9a80-ba298714e8b8": {
-    "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30905959_1800.mp3",
+    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30905959_1800.mp3",
     "date": "2026-11-23T06:29:00.000Z",
-    "resolvedAt": 1795445689939
+    "resolvedAt": 1796658236948
   },
   "ContentItem-bba6b42a-07c1-4b78-9a90-2c7d522d88e5": {
     "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30914659_1800.mp3",
@@ -1008,5 +1008,10 @@
     "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/31012656_1800.mp3",
     "date": "2026-12-05T13:08:00.000Z",
     "resolvedAt": 1796564486604
+  },
+  "ContentItem-fbafd29a-03d9-49ba-9b4c-89622f08af73": {
+    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/31023625_1800.mp3",
+    "date": "2026-12-07T06:35:00.000Z",
+    "resolvedAt": 1796658235988
   }
 }
