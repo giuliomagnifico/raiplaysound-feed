@@ -4,16 +4,6 @@
     "date": "2025-11-02T12:14:00.000Z",
     "resolvedAt": 1796186675514
   },
-  "ContentItem-057afe88-73a5-4d28-a08b-a52b171e09d6": {
-    "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/30794290.mp3",
-    "date": "2026-11-09T07:24:00.000Z",
-    "resolvedAt": 1796658173709
-  },
-  "ContentItem-7e24e6c9-e5d6-45ef-ae31-cf1c25d5e361": {
-    "mp3": "https://creativemedia9-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/30796861.mp3",
-    "date": "2026-11-09T12:12:00.000Z",
-    "resolvedAt": 1796706596346
-  },
   "ContentItem-c37d0128-691b-41c2-962e-3873f0b022b2": {
     "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/30806028.mp3",
     "date": "2026-11-10T12:48:00.000Z",
@@ -30,9 +20,9 @@
     "resolvedAt": 1796835606721
   },
   "ContentItem-ce639239-0443-4686-8d12-ad163a9a2e88": {
-    "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/30814672.mp3",
+    "mp3": "https://creativemedia9-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/30814672.mp3",
     "date": "2026-11-11T12:12:00.000Z",
-    "resolvedAt": 1795634726048
+    "resolvedAt": 1796885858717
   },
   "ContentItem-fd6ad544-4e75-43b7-9adb-ae63c25ac5f3": {
     "mp3": "https://creativemedia9-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/30823919.mp3",
@@ -175,9 +165,9 @@
     "resolvedAt": 1796835605805
   },
   "ContentItem-56c2bed0-96c1-41e8-88fb-496e2e67a8c9": {
-    "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/30927527.mp3",
+    "mp3": "https://creativemedia9-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/30927527.mp3",
     "date": "2026-11-25T12:16:00.000Z",
-    "resolvedAt": 1795634725561
+    "resolvedAt": 1796885856838
   },
   "ContentItem-3686265c-ebf5-4a2d-8d38-618f21995ada": {
     "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/30936808.mp3",
