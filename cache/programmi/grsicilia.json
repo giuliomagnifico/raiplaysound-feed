@@ -142,7 +142,7 @@
   "ContentItem-86363bd8-c6ad-4397-adcc-44adbdd7b0d6": {
     "mp3": "https://creativemedia9-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Sicilia_mp3/30960250.mp3",
     "date": "2026-11-29T12:12:00.000Z",
-    "resolvedAt": 1795959171808
+    "resolvedAt": 1797172438124
   },
   "ContentItem-e8300cbd-85ff-4b9d-85f6-c27e0a957cc0": {
     "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Sicilia_mp3/30969144.mp3",
@@ -288,5 +288,10 @@
     "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Sicilia_mp3/31067693.mp3",
     "date": "2026-12-12T12:12:00.000Z",
     "resolvedAt": 1797124712709
+  },
+  "ContentItem-d601730d-ed2f-48af-b754-1345db671029": {
+    "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Sicilia_mp3/31074569.mp3",
+    "date": "2026-12-13T12:08:00.000Z",
+    "resolvedAt": 1797172437818
   }
 }
