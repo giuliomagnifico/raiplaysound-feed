@@ -233,5 +233,10 @@
     "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/america7_podcast/31060980_256.mp3",
     "date": "2026-12-12T13:46:00.000Z",
     "resolvedAt": 1797065480537
+  },
+  "ContentItem-3b396d65-c371-4dfe-89c8-6ce9845cf97a": {
+    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/america7_podcast/31119116_256.mp3",
+    "date": "2026-12-19T14:46:00.000Z",
+    "resolvedAt": 1797646749727
   }
 }
