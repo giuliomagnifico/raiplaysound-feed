@@ -1008,5 +1008,10 @@
     "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut_Revolution/31122036_1800.mp3",
     "date": "2026-12-18T19:45:00.000Z",
     "resolvedAt": 1797646757835
+  },
+  "ContentItem-841230cb-ea9e-4bf7-9859-b05c4f4efb50": {
+    "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut_Revolution/31143357_1800.mp3",
+    "date": "2026-12-21T19:03:00.000Z",
+    "resolvedAt": 1797884388995
   }
 }
