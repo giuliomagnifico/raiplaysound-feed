@@ -137,7 +137,7 @@
   "ContentItem-4596d2ed-d39a-4595-bac8-e1dd68cfab31": {
     "mp3": "https://creativemedia9-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Puglia_mp3/31123168.mp3",
     "date": "2026-12-19T07:28:00.000Z",
-    "resolvedAt": 1797667944911
+    "resolvedAt": 1798881732552
   },
   "ContentItem-cad3b6ea-f537-4c16-a0a2-bc2807a7866a": {
     "mp3": "https://creativemedia9-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Puglia_mp3/31124894.mp3",
@@ -258,5 +258,10 @@
     "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Puglia_mp3/31209785.mp3",
     "date": "2027-01-01T07:36:00.000Z",
     "resolvedAt": 1798808377903
+  },
+  "ContentItem-c47b2557-4d07-49c1-b651-e5c6bffb1f0d": {
+    "mp3": "https://creativemedia9-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Puglia_mp3/31215033.mp3",
+    "date": "2027-01-02T07:08:00.000Z",
+    "resolvedAt": 1798881732353
   }
 }
